@@ -1,0 +1,21 @@
+agent: 5 bills to pay from qor18lv80kpv4gpsf2zgv3efztnhrgef9v9x0mlt3l
+
+- VPS hosting, Jakarta region: 0.8 QOR
+  0.8 QOR -> qor16gvzjk0fxh...  PAID  (VPS hosting, Jakarta region)  hybrid ML-DSA-87: verified
+      https://explore.qore.network/tx/E5F34841959C467520C4F481F2773BA788E60BD835D58097F95892CD8A1EF8C3
+- Domain renewal .id: 0.5 QOR
+  0.5 QOR -> qor16gvzjk0fxh...  PAID  (Domain renewal .id)  hybrid ML-DSA-87: verified
+      https://explore.qore.network/tx/DF8240B1F8FA1D442423049EA5D67F3C5CF5E89199EC873FFD7BAC9D97E02B59
+- Invoice from an unknown sender: 5 QOR
+  5 QOR -> qor16gvzjk0fxh...  REFUSED BY THE CHAIN: per-tx limit 1000000uqor exceeded (attempted 5000000): spending limit exceeded
+      https://explore.qore.network/tx/74A82140CFBB23A3591B170AA5DEE76E8CE4706BCBD6BC2271ABF8136EB52D43
+- API credits top-up: 1 QOR
+  1 QOR -> qor16gvzjk0fxh...  PAID  (API credits top-up)  hybrid ML-DSA-87: verified
+      https://explore.qore.network/tx/51A833C303366FAE37FE88D54A845CA5BBCE3F0FC5C73573811A8CDFB9EDD8CB
+- Monitoring subscription: 0.9 QOR
+  0.9 QOR -> qor16gvzjk0fxh...  REFUSED BY THE CHAIN: daily limit 3000000uqor exceeded: spent 2300000, remaining 700000, attempted 900000: spending limit exceeded
+      https://explore.qore.network/tx/B19F7A01B4CA0CD31F77CD15851BA3CABB1A0AFBD530940BD79B1CAD0BE48570
+
+agent: 3 paid, 2 refused by the chain
+agent revoked  E6F569F7C3A71A2E90A76FB2A9508CB34FC12E7CDB5348D24F751329EFFEC15F
+  0.1 QOR -> qor16gvzjk0fxh...  REFUSED BY THE CHAIN: linked key is unbound or revoked: authenticator not permitted for this action
